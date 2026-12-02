@@ -1,9 +1,21 @@
 {
-  "status": "Idle",
-  "completed": 304,
-  "total": 304,
-  "current_app": "None",
+  "status": "Analyzing",
+  "completed": 87,
+  "total": 305,
+  "current_app": "com.foodcity.mobile",
   "history": [
+    {
+      "package": "com.foodcity.mobile",
+      "app_name": "Com",
+      "report_id": "a34caf48c3ab6eff75b19d4ce45ae1e30b6024c34de1f612c8462e3d1cb99bfa",
+      "timestamp": "2026-12-02T19:37:29Z",
+      "cve_summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
     {
       "package": "ca.skipthedishes.dashboard",
       "app_name": "Ca",
