@@ -1,8 +1,8 @@
 {
-  "status": "Analyzing",
-  "completed": 87,
+  "status": "Idle",
+  "completed": 305,
   "total": 305,
-  "current_app": "com.foodcity.mobile",
+  "current_app": "None",
   "history": [
     {
       "package": "com.foodcity.mobile",
