@@ -1,8 +1,8 @@
 {
-  "status": "Analyzing",
-  "completed": 140,
+  "status": "Idle",
+  "completed": 305,
   "total": 305,
-  "current_app": "com.mm.android.direct.EasyViewerPro",
+  "current_app": "None",
   "history": [
     {
       "package": "com.mm.android.direct.EasyViewerPro",
