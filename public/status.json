@@ -1,9 +1,21 @@
 {
-  "status": "Idle",
-  "completed": 305,
+  "status": "Analyzing",
+  "completed": 140,
   "total": 305,
-  "current_app": "None",
+  "current_app": "com.mm.android.direct.EasyViewerPro",
   "history": [
+    {
+      "package": "com.mm.android.direct.EasyViewerPro",
+      "app_name": "Com",
+      "report_id": "63a520a3759c9565fb95062cc45b126e5778212aebf607daa9bb79eaa11a73be",
+      "timestamp": "2026-12-03T23:25:33Z",
+      "cve_summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
     {
       "package": "com.foodcity.mobile",
       "app_name": "Com",
