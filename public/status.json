@@ -1,8 +1,8 @@
 {
-  "status": "Analyzing",
-  "completed": 153,
+  "status": "Idle",
+  "completed": 313,
   "total": 313,
-  "current_app": "com.norq.shopex.sharaf",
+  "current_app": "None",
   "history": [
     {
       "package": "com.norq.shopex.sharaf",
