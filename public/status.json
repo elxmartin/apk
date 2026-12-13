@@ -1,9 +1,21 @@
 {
-  "status": "Idle",
-  "completed": 311,
-  "total": 311,
-  "current_app": "None",
+  "status": "Analyzing",
+  "completed": 137,
+  "total": 313,
+  "current_app": "com.mcdonalds.mobileapp",
   "history": [
+    {
+      "package": "com.mcdonalds.mobileapp",
+      "app_name": "Com",
+      "report_id": "b3c458d56b602e5dd54b598946a8dac289d92d28b8b71e9bdedbb31590bbcaa5",
+      "timestamp": "2026-12-13T11:11:42Z",
+      "cve_summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
     {
       "package": "com.norq.shopex.sharaf",
       "app_name": "Com",
