@@ -1,9 +1,21 @@
 {
-  "status": "Idle",
-  "completed": 306,
-  "total": 306,
-  "current_app": "None",
+  "status": "Analyzing",
+  "completed": 118,
+  "total": 308,
+  "current_app": "com.landmarkgroup.homecentrestores",
   "history": [
+    {
+      "package": "com.landmarkgroup.homecentrestores",
+      "app_name": "Com",
+      "report_id": "e403863936a340b4140d64b106f8be4cdf2cf4dcc25350c21373b3d2a8622cf7",
+      "timestamp": "2026-12-21T03:29:05Z",
+      "cve_summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
     {
       "package": "com.mcdonalds.mobileapp",
       "app_name": "Com",
