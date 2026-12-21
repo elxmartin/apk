@@ -1,8 +1,8 @@
 {
-  "status": "Analyzing",
-  "completed": 118,
+  "status": "Idle",
+  "completed": 308,
   "total": 308,
-  "current_app": "com.landmarkgroup.homecentrestores",
+  "current_app": "None",
   "history": [
     {
       "package": "com.landmarkgroup.homecentrestores",
