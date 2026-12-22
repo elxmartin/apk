@@ -1,8 +1,8 @@
 {
-  "status": "Analyzing",
-  "completed": 236,
+  "status": "Idle",
+  "completed": 273,
   "total": 273,
-  "current_app": "com.zmodo",
+  "current_app": "None",
   "history": [
     {
       "package": "com.zmodo",
