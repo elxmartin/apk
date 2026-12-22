@@ -1,9 +1,21 @@
 {
-  "status": "Idle",
-  "completed": 308,
-  "total": 308,
-  "current_app": "None",
+  "status": "Analyzing",
+  "completed": 236,
+  "total": 273,
+  "current_app": "com.zmodo",
   "history": [
+    {
+      "package": "com.zmodo",
+      "app_name": "Com",
+      "report_id": "535f9dcbc5914e36cb9c69092527f64f237229d0effba7cf904af7b2a8886558",
+      "timestamp": "2026-12-22T05:17:42Z",
+      "cve_summary": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
     {
       "package": "com.landmarkgroup.homecentrestores",
       "app_name": "Com",
